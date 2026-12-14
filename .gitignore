@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data: rebuilt by the notebooks, not committed
+data/external/
+data/raw_kaggle/
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed_v4/*
+!data/processed_v4/.gitkeep
